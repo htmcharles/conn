@@ -1,3 +1,12 @@
 {
-    "cmake.sourceDirectory": "C:/YEAR2/flutter/conn/linux"
+  "cmake.sourceDirectory": "C:/YEAR2/flutter/conn/linux",
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
